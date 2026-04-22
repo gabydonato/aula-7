@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+</head>
+
+<body>
+    <h1>Informações do aluno</h1>
+    <p>Nome do aluno<br>
+
+        <Body style="background-color: lightblue;">
+            <input type="text" id="Nome" placeholder="Digite o nome"><br>
+    </p>
+    <p>Idade do aluno<br>
+        <input type="number" id="idade" placeholder="Digite a idade"><br>
+    </p>
+    <p>Data de nascimento<br>
+        <input type="date" id="Data-nasc" placeholder="Digite a data de nascimento"><br>
+    </p>
+    <p>Nome da escola<br>
+        <input type="text" id="Nome-escola" placeholder="Digite o nome da escola"><br>
+    </p>
+    <p>Série que está cursando<br>
+        <input type="text" id="serie" placeholder="Digite a série"><br>
+    </p>
+    <p>Curso que deseja fazer<br>
+        <input type="text" id="Curso" placeholder="Digite o curso"><br>
+    </p>
+
+    <button onclick="verificar()">verificação</button>
+
+    <script>
+        function verificar() {
+            let idade = document.getElementById("idade");
+
+            if (idade < 14) {
+                alert("Você não tem a idade para o curso, idade mínima 14 anos! ");
+            } else if (idade > 18) {
+                alert("Você pode fazer o Curso de PPT e Mentoria ");
+
+            } else (idade){
+                alert ("Você pode fazer os Cursos de Web Design, Programação, RH e Ass. Admin.")
+
+            }
+        }
+    </script>
+</body>
+
+</html>
